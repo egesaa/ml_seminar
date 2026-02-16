@@ -1,0 +1,35 @@
+# CFD Trustworthiness Prediction Project
+# Requirements for Python 3.8+
+
+# Core ML frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data handling
+pandas>=1.5.0
+numpy>=1.23.0
+openpyxl>=3.0.0  # For reading Excel files
+
+# Image processing
+Pillow>=9.0.0
+
+# Visualization
+matplotlib>=3.6.0
+
+# Utilities
+tqdm>=4.64.0  # Progress bars
+
+# Optional: For StyleGAN2 (if using NVIDIA's implementation)
+# click
+# requests
+# pyspng
+# ninja
+# imageio-ffmpeg
+
+# Optional: For Jupyter notebooks
+# jupyter
+# ipywidgets
+
+# Note: For Apple Silicon (M1/M2/M3), PyTorch with MPS support is included
+# by default in recent versions. Install via:
+# pip install torch torchvision
